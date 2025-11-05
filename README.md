@@ -35,8 +35,7 @@ environment/
   datasets/               OHLCV CSVs used for training/testing
   marketEnv.py            Legacy environment (reference)
 docs/
- 
-submission_materials/     Reports and slides
+
 README.md                 You are here
 ```
 
