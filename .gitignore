@@ -1,0 +1,17 @@
+*.env
+__pycache__/
+.pytest_cache/
+.DS_Store
+.venv/
+venv/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+docs/images/*.png
+results/
+agents/trained_models/**/predictions.csv
+agents/trained_models/**/profit_stats.json
